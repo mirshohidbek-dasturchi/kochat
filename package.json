@@ -1,0 +1,10 @@
+{
+  "name": "niholzor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Niholzor ko‘chatlar internet-do‘koni",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
